@@ -1,0 +1,61 @@
+/* Site de Pixy : les couleurs et les polices de l'appli (thème Encre), en clair et en sombre. */
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; font-display: swap;
+  src: url(fonts/bricolage-grotesque-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; font-display: swap;
+  src: url(fonts/bricolage-grotesque-latin-ext.woff2) format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF, U+2020, U+20A0-20C4; }
+@font-face { font-family: "Figtree"; font-weight: 400; font-display: swap;
+  src: url(fonts/figtree-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Figtree"; font-weight: 400; font-display: swap;
+  src: url(fonts/figtree-latin-ext.woff2) format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF, U+2020, U+20A0-20C4; }
+:root {
+  color-scheme: light dark;
+  --paper: #F2F2F6; --surface: #FFFFFF; --sunken: #E8E8EF; --line: #DADAE5;
+  --ink: #15172B; --ink-2: #565872; --accent: #15172B; --on-accent: #FFFFFF;
+  --dot: #F4B400;
+  --display: "Bricolage Grotesque", "Avenir Next Condensed", "Segoe UI", system-ui, sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #0D0E15; --surface: #171923; --sunken: #10111A; --line: #2B2D3D;
+    --ink: #EEEFF7; --ink-2: #A9ABC2; --accent: #EEEFF7; --on-accent: #10111A; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); }
+main { max-width: 44rem; margin: 0 auto; padding: 32px 20px 64px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.brand { display: inline-block; text-decoration: none; margin-bottom: 28px; }
+.brand-word { display: inline-block; font: 800 2.25rem/1 var(--display); letter-spacing: -0.04em; }
+.brand-i { position: relative; display: inline-block; letter-spacing: 0; margin-right: -0.04em; }
+.brand-i i { position: absolute; left: 50%; bottom: 0.8em; width: 0.2em; height: 0.2em; margin-left: -0.1em;
+  border-radius: 0.04em; background: var(--dot); }
+h1, h2 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 6vw, 2.75rem); margin: 0 0 8px; }
+h2 { font-size: 1.375rem; margin: 40px 0 10px; }
+.lede { color: var(--ink-2); margin: 0 0 24px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 20px 22px; margin: 24px 0; }
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+ul { padding-left: 1.25em; }
+li { margin: 4px 0; }
+.table { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.9375rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 400; color: var(--ink-2); background: var(--sunken); }
+/* Écran étroit : chaque ligne du tableau devient une petite fiche. */
+@media (max-width: 560px) {
+  thead { display: none; }
+  tr { display: block; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  tr:last-child { border-bottom: 0; }
+  td { display: block; padding: 2px 0; border: 0; }
+  td::before { content: attr(data-label); display: block; color: var(--ink-2); font-size: 0.8125rem; margin-top: 6px; }
+  td:first-child { font-weight: 400; }
+  td:first-child::before { margin-top: 0; }
+}
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px;
+  background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 400; }
+.meta { color: var(--ink-2); font-size: 0.9375rem; }
+footer { margin-top: 48px; color: var(--ink-2); font-size: 0.875rem; }
