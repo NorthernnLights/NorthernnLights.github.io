@@ -4,9 +4,9 @@
 @font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; font-display: swap; src: url(fonts/bricolage-grotesque-latin.woff2) format("woff2"); }
 @font-face { font-family: "Poppins"; font-weight: 600; font-display: swap; src: url(fonts/poppins_semibold.woff2) format("woff2"); }
 
-:root { color-scheme: light dark; --bg: #fff; --ink: #14152a; --soft: #55576d; --line: #dcdde6; --panel: #f3f3f6; --link: #1b3a6b;
+:root { color-scheme: light dark; --bg: #fff; --ink: #14152a; --soft: #55576d; --line: #dcdde6; --panel: #f3f3f6; --link: #1b3a6b; --logo: #1b3a6b; --logo-vide: #a9aec2;
   --jaune: #ffc83d; --marine: #1b3a6b; --bleu: #2459e8; }
-@media (prefers-color-scheme: dark) { :root { --bg: #101119; --ink: #f1f1f6; --soft: #aeb0c4; --line: #2e3040; --panel: #1a1b26; --link: #a9c4ff; } }
+@media (prefers-color-scheme: dark) { :root { --bg: #101119; --ink: #f1f1f6; --soft: #aeb0c4; --line: #2e3040; --panel: #1a1b26; --link: #a9c4ff; --logo: #8fb0ee; --logo-vide: #6d7290; } }
 
 * { box-sizing: border-box; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 24px; }
@@ -31,7 +31,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* En-tête et pied de page */
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 24px; padding-block: 12px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.1875rem; letter-spacing: -.02em; }
-.logo svg { width: 30px; height: 30px; }
+.logo svg { width: 32px; height: 32px; }
 .top nav { display: flex; flex-wrap: wrap; column-gap: 26px; }
 .top nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 1rem; }
 .top nav a:hover { text-decoration: underline; }
