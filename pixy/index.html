@@ -3,28 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
 <title>Pixy, ton année en pixels</title>
-<meta name="description" content="Pixy : suivi d&#x27;habitudes, une couleur par jour.">
-<link rel="stylesheet" href="site.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='3' fill='%23F4B400'/%3E%3C/svg%3E">
+<meta name="description" content="Pixy est un journal d&#x27;humeur et d&#x27;habitudes : une couleur par jour, et ton année se dessine. Pour Android et iPhone.">
+<link rel="canonical" href="https://verpys.fr/pixy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Verpys Lab">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Pixy, ton année en pixels">
+<meta property="og:description" content="Pixy est un journal d&#x27;humeur et d&#x27;habitudes : une couleur par jour, et ton année se dessine. Pour Android et iPhone.">
+<meta property="og:url" content="https://verpys.fr/pixy/">
+<meta property="og:image" content="https://verpys.fr/img/og-pixy.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../site.css">
 </head>
 <body>
-<main>
-<a class="brand" href="./" aria-label="Pixy"><span class="brand-word" aria-hidden="true">p<span class="brand-i">ı<i></i></span>xy</span></a>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="wrap top">
+<a class="logo" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 4h8.2L16 20.5V31h-2.6z" fill="#2459e8"/><path d="M30 4h-8.2L16 20.5V31h2.6z" fill="currentColor"/><rect x="12.6" y="2" width="6.8" height="6.8" rx="1.6" fill="#ffc83d"/></svg>Verpys Lab</a>
+<nav aria-label="Applications"><a href="../metro-quest/">Métro Quest</a><a href="../pixy/" aria-current=page>Pixy</a><a href="../castnwatch/">Cast’n Watch</a></nav>
+</header>
+<main id="contenu">
+<section class="hero pixy"><div class="wrap">
+<div class="txt"><p class="nom" style="font-size:2.25rem;line-height:1" aria-label="Pixy" role="img"><span class="mot" aria-hidden="true">p<span>ı<i></i></span>xy</span></p>
 <h1>Ton année en pixels</h1>
-<p class="lede">Chaque jour, pose une couleur sur ce que tu suis : ton humeur, ton sommeil, ton sport, une habitude. Au fil des semaines, ton année se dessine, un pixel après l’autre.</p>
-<div class="card">
-<ul>
-<li>Autant de suivis que tu veux, jusqu’à quatre couleurs le même jour, un nuancier et un cercle chromatique.</li>
-<li>Notes et photos, objectifs, bilan avec tes courbes et tes séries.</li>
-<li>Widgets d’écran d’accueil et rappel du soir.</li>
-<li>Pas de compte à créer : tes suivis restent sur ton téléphone.</li>
-</ul>
-</div>
-<p><a class="btn" href="confidentialite/">Politique de confidentialité</a></p>
-<p class="meta">Pixy est éditée par Verpys Lab. Contact : <a href="mailto:pixy@verpys.fr">pixy@verpys.fr</a></p>
-<footer>Polices : Bricolage Grotesque et Figtree, licence SIL Open Font License 1.1 (<a href="fonts/OFL-BricolageGrotesque.txt">1</a>, <a href="fonts/OFL-Figtree.txt">2</a>).</footer>
+<p class="lead">Chaque jour, pose une couleur sur ce que tu suis : ton humeur, ton sommeil, ton sport, une habitude. Au fil des semaines, ton année se dessine, un pixel après l’autre.</p>
+<p class="dispo">Bientôt sur Google Play et l’App Store.</p></div>
+<div class="paire"><div class="tel"><img src="../img/pixy-stats-light.webp" width="640" height="1385" alt="Le bilan de l'année dans Pixy : la répartition des jours et leur évolution"></div><div class="tel"><img src="../img/pixy-today-light.webp" width="640" height="1385" alt="L'écran Aujourd'hui de Pixy : humeur, lecture et sommeil à remplir"></div></div>
+</div></section>
+<section class="sec pixy-t"><div class="wrap">
+<h2>Essaie : colorie quelques jours</h2>
+<p class="soft" style="margin-top:10px">Choisis une couleur, puis touche une case. C’est une année d’exemple ; rien n’est enregistré.</p>
+<div class="annee"><fieldset class="pal"><legend class="skip">Couleur du jour</legend><label><input type="radio" name="niveau" id="n0" value="#ffc83d" checked><i style="--c:#ffc83d"></i>Super</label><label><input type="radio" name="niveau" id="n1" value="#7ccbea"><i style="--c:#7ccbea"></i>Bien</label><label><input type="radio" name="niveau" id="n2" value="#b9b7cc"><i style="--c:#b9b7cc"></i>Bof</label><label><input type="radio" name="niveau" id="n3" value="#5f6fa3"><i style="--c:#5f6fa3"></i>Difficile</label><label><input type="radio" name="niveau" id="n4" value="#2e2f5b"><i style="--c:#2e2f5b"></i>Très dur</label></fieldset>
+<div class="grille" id="grille" role="group" aria-label="Année d'exemple, une case par jour"></div>
+<p class="compte" id="compte" aria-live="polite"></p></div>
+</div></section>
+<section class="sec panel pixy-t"><div class="wrap">
+<h2>Tout ce qu’une couleur peut raconter</h2>
+<div class="liste">
+<div><h3>Tes suivis, tes mots</h3><p>Autant de suivis que tu veux, avec jusqu’à huit niveaux chacun. Vingt idées prêtes à l’emploi pour commencer.</p></div>
+<div><h3>Les journées contrastées</h3><p>Jusqu’à quatre couleurs se partagent la même case, quand un seul mot ne suffit pas.</p></div>
+<div><h3>Des notes et des photos</h3><p>Un mot sur ta journée, jusqu’à quatre photos, et toutes tes notes à relire à la suite.</p></div>
+<div><h3>Un bilan clair</h3><p>La répartition de tes jours, tes courbes mois par mois, tes séries et tes records.</p></div>
+<div><h3>Des objectifs</h3><p>Trois séances de sport par semaine ? Fixe le cap, Pixy te montre où tu en es.</p></div>
+<div><h3>Ton année à garder</h3><p>Un export Excel ou PDF, et une sauvegarde dans un fichier pour changer de téléphone.</p></div>
+</div></div></section>
+<section class="sec pixy pixy-t" style="padding-top:clamp(48px,7vw,96px)"><div class="wrap duo" style="align-items:center">
+<div><h2>Ta journée, sans ouvrir l’appli</h2><p style="margin-top:14px">Les widgets affichent tes dernières semaines, ta journée, ton année ou ta série en cours, aux couleurs de ton thème. Un rappel sonne le soir, seulement si ta journée n’est pas remplie.</p><p style="margin-top:14px">Onze thèmes de couleur et six fonds à petits dessins, en clair comme en sombre.</p></div>
+<div class="widgets"><img src="../img/widget-annee-grand.webp" width="1014" height="1062" loading="lazy" alt="Widget Année de Pixy : les douze mois de l'humeur"><div><img src="../img/widget-semaines-moyen.webp" width="1014" height="474" loading="lazy" alt="Widget Semaines de Pixy"><img src="../img/widget-aujourdhui-moyen.webp" width="1014" height="474" loading="lazy" alt="Widget Aujourd'hui de Pixy"></div></div>
+</div></section>
+<section class="sec pixy-t" id="assistance" style="padding-top:clamp(48px,7vw,96px)"><div class="wrap duo">
+<h2>Questions fréquentes</h2>
+<div class="rangs">
+<div><h3>Où vont mes données ?</h3><p>Tes suivis, tes notes et tes photos restent sur ton téléphone. Pixy n’a ni compte ni serveur. La publicité, fournie par Google, reçoit des informations techniques sur l’appareil, jamais tes suivis. <a href="confidentialite/">Lire la politique de confidentialité</a></p></div>
+<div><h3>Comment retirer la publicité ?</h3><p>Pendant 7 jours en regardant une vidéo, ou pour toujours par un achat unique. Elle n’apparaît jamais pendant que tu remplis ta journée, ni sur ton année.</p></div>
+<div><h3>Je change de téléphone</h3><p>Dans les réglages, touche « Enregistrer une sauvegarde », puis importe ce fichier sur le nouveau téléphone.</p></div>
+<div><h3>Tout effacer</h3><p>Dans les réglages, touche « Effacer toutes mes données ». Désinstaller Pixy les efface aussi du téléphone.</p></div>
+<div><h3>Une autre question ?</h3><p>Écris à <a href="mailto:pixy@verpys.fr">pixy@verpys.fr</a>.</p></div>
+</div></div></section>
 </main>
+<footer class="foot"><div class="wrap">
+<div><a class="logo" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 4h8.2L16 20.5V31h-2.6z" fill="#2459e8"/><path d="M30 4h-8.2L16 20.5V31h2.6z" fill="currentColor"/><rect x="12.6" y="2" width="6.8" height="6.8" rx="1.6" fill="#ffc83d"/></svg>Verpys Lab</a><p class="soft">Applications mobiles pour Android et iPhone.</p></div>
+<ul><li><a href="../metro-quest/">Métro Quest Paris</a></li><li><a href="../pixy/">Pixy</a></li><li><a href="../castnwatch/">Cast’n Watch</a></li></ul>
+<ul><li><a href="mailto:pixy@verpys.fr">pixy@verpys.fr</a></li><li><a href="../mentions-legales/">Mentions légales</a></li><li><a href="../pixy/confidentialite/">Confidentialité de Pixy</a></li></ul>
+<p class="legal">Google Play est une marque de Google LLC. App Store et iPhone sont des marques d’Apple Inc.</p>
+</div></footer>
+<script>
+{
+  // Année d'exemple : même principe que l'appli, une case par jour. Rien n'est enregistré.
+  const grille = document.getElementById("grille"), compte = document.getElementById("compte");
+  const mois = ["Janv.", "Févr.", "Mars", "Avr.", "Mai", "Juin", "Juil.", "Août", "Sept.", "Oct.", "Nov.", "Déc."];
+  const noms = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  const jours = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  const niveaux = [...document.querySelectorAll(".pal input")].map((e) => ({ c: e.value, n: e.parentElement.textContent.trim() }));
+  const etroit = matchMedia("(max-width: 720px)");
+  let graine = 7, humeur = 1.2;
+  const hasard = () => (graine = (graine * 16807) % 2147483647) / 2147483647;
+  const cases = [];
+  const poser = (b, c) => {
+    b.style.setProperty("--c", c || "var(--vide)");
+    b.dataset.c = c || "";
+    b.setAttribute("aria-label", b.dataset.jour + (c ? " : " + niveaux.find((x) => x.c === c).n : " : vide"));
+  };
+  const compter = () => {
+    const pleins = cases.filter((b) => b.dataset.c), choix = document.querySelector(".pal :checked").value, nom = niveaux.find((x) => x.c === choix).n;
+    compte.textContent = pleins.length + " jours remplis, dont " + pleins.filter((b) => b.dataset.c === choix).length + " en « " + nom + " ».";
+  };
+  mois.forEach((m, i) => {
+    const t = document.createElement("b");
+    t.dataset.m = i; t.dataset.long = m; t.setAttribute("aria-hidden", "true"); grille.append(t);
+    for (let j = 1; j <= jours[i]; j++) {
+      const b = document.createElement("button");
+      b.type = "button"; b.dataset.m = i; b.dataset.j = j; b.dataset.jour = (j === 1 ? "1er" : j) + " " + noms[i];
+      b.tabIndex = cases.length ? -1 : 0;
+      humeur = Math.min(4, Math.max(0, humeur + (hasard() - 0.52) * 1.7));
+      poser(b, i < 9 || (i === 9 && j < 13) ? niveaux[Math.round(humeur)].c : "");
+      cases.push(b); grille.append(b);
+    }
+  });
+  // Mois en lignes sur un grand écran, en colonnes sur un téléphone, comme dans l'appli.
+  const placer = () => grille.querySelectorAll("[data-m]").forEach((e) => {
+    const m = +e.dataset.m + 1, j = +(e.dataset.j || 0) + 1;
+    e.style.gridArea = etroit.matches ? j + " / " + (m + 1) : m + " / " + j;
+    if (!e.dataset.j) { e.textContent = etroit.matches ? e.dataset.long[0] : e.dataset.long; e.style.justifySelf = etroit.matches ? "center" : ""; }
+  });
+  placer(); etroit.addEventListener("change", placer); compter();
+  grille.addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    const c = document.querySelector(".pal :checked").value;
+    poser(b, b.dataset.c === c ? "" : c); compter();
+  });
+  grille.addEventListener("keydown", (e) => {
+    const i = cases.indexOf(e.target), h = etroit.matches ? { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -30, ArrowRight: 30 } : { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -30, ArrowDown: 30 };
+    const v = cases[i + h[e.key]]; if (i < 0 || !v) return;
+    e.preventDefault(); e.target.tabIndex = -1; v.tabIndex = 0; v.focus();
+  });
+  document.querySelector(".pal").addEventListener("change", compter);
+}
+</script>
 </body>
 </html>
