@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owlpage, un lecteur pour tous vos livres</title>
+<meta name="description" content="Owlpage ouvre vos EPUB, PDF, MOBI, documents et bandes dessinées, les range et vous laisse régler la page à votre goût. Pour Android et iPhone.">
+<link rel="canonical" href="https://verpys.fr/owlpage/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Verpys Lab">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Owlpage, un lecteur pour tous vos livres">
+<meta property="og:description" content="Owlpage ouvre vos EPUB, PDF, MOBI, documents et bandes dessinées, les range et vous laisse régler la page à votre goût. Pour Android et iPhone.">
+<meta property="og:url" content="https://verpys.fr/owlpage/">
+<meta property="og:image" content="https://verpys.fr/img/og-owlpage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="wrap top">
+<a class="logo" href="../"><svg viewBox="4 4 58 58" aria-hidden="true"><circle cx="18.5" cy="18.5" r="9.5" fill="none" stroke="var(--logo)" stroke-width="7"/><rect x="35" y="5.5" width="25" height="25" rx="6" fill="#ffc83d"/><path d="M9 36.5v20a3 3 0 0 0 4.6 2.5l15.6-10a3 3 0 0 0 0-5L13.6 34a3 3 0 0 0-4.6 2.5z" fill="#2459e8"/><rect x="37.5" y="37" width="20" height="20" rx="5" fill="none" stroke="var(--logo-vide)" stroke-width="3" stroke-dasharray="5 4.2"/></svg>Verpys Lab</a>
+<nav aria-label="Applications"><a href="../metro-quest/">Métro Quest</a><a href="../pixy/">Pixy</a><a href="../castnwatch/">Cast’n Watch</a><a href="../owlpage/" aria-current=page>Owlpage</a></nav>
+</header>
+<main id="contenu">
+<section class="hero owl"><div class="wrap">
+<div class="txt"><p class="nom"><img src="../img/icone-owlpage.webp" width="56" height="56" alt="">Owlpage</p>
+<h1>Un lecteur pour tous vos livres</h1>
+<p class="lead">EPUB, PDF, documents, bandes dessinées : Owlpage ouvre vos fichiers, les range et vous laisse régler la page à votre goût.</p>
+<p class="dispo">En préparation pour Android et iPhone.</p></div>
+<div class="paire"><div class="tel"><img src="../img/owlpage-papier.webp" width="640" height="1391" alt="Une fable ouverte dans Owlpage avec le thème Papier, un passage surligné et les commandes de lecture"></div><div class="tel"><img src="../img/owlpage-lecture.webp" width="640" height="1391" alt="L'accueil d’Owlpage : le livre en cours et les prochaines lectures"></div></div>
+</div></section>
+<section class="sec page owl-t" id="page"><div class="wrap reglage">
+<div><h2>Essayez : réglez cette page</h2>
+<p style="margin-top:12px">Le thème, la police et la taille changent comme dans l’application, qui règle aussi l’interligne, les marges et la graisse, et accepte vos propres polices.</p>
+<fieldset class="themes"><legend>Thème</legend><label><input type="radio" name="theme" value="Original" data-fond="#ffffff" data-encre="#1c1c1e" data-accent="#157a72" checked><i style="background:#ffffff;color:#1c1c1e" aria-hidden="true">Aa</i>Original</label><label><input type="radio" name="theme" value="Papier" data-fond="#f6ecd9" data-encre="#47382a" data-accent="#a4602c"><i style="background:#f6ecd9;color:#47382a" aria-hidden="true">Aa</i>Papier</label><label><input type="radio" name="theme" value="Calme" data-fond="#e6ebdf" data-encre="#2f3a2e" data-accent="#3f7a4e"><i style="background:#e6ebdf;color:#2f3a2e" aria-hidden="true">Aa</i>Calme</label><label><input type="radio" name="theme" value="Ardoise" data-fond="#3a3b40" data-encre="#e4e4e8" data-accent="#8fd0b0"><i style="background:#3a3b40;color:#e4e4e8" aria-hidden="true">Aa</i>Ardoise</label><label><input type="radio" name="theme" value="Nuit" data-fond="#000000" data-encre="#c9c9ce" data-accent="#3dbdb0"><i style="background:#000000;color:#c9c9ce" aria-hidden="true">Aa</i>Nuit</label><label><input type="radio" name="theme" value="Console" data-fond="#0b120c" data-encre="#6be38a" data-accent="#c8f06a"><i style="background:#0b120c;color:#6be38a" aria-hidden="true">Aa</i>Console</label></fieldset>
+<fieldset class="polices"><legend>Police</legend><label style="font-family:Literata"><input type="radio" name="police" value="Literata" checked>Literata</label><label style="font-family:Garamond"><input type="radio" name="police" value="Garamond">Garamond</label><label style="font-family:Atkinson"><input type="radio" name="police" value="Atkinson">Atkinson</label><label style="font-family:OpenDyslexic"><input type="radio" name="police" value="OpenDyslexic">OpenDyslexic</label></fieldset>
+<div class="taille" role="group" aria-label="Taille du texte"><button type="button" data-pas="-12" aria-label="Texte plus petit">A</button><output id="taille" aria-live="polite">112 %</output><button type="button" data-pas="12" aria-label="Texte plus grand">A</button></div></div>
+<div class="feuille" id="feuille"><h3>Le Corbeau et le Renard</h3><p><span>Maître Corbeau, sur un arbre perché,</span><span>Tenait en son bec un fromage.</span><span>Maître Renard, par l’odeur alléché,</span><span>Lui tint à peu près ce langage :</span><span>« Et bonjour, Monsieur du Corbeau.</span><span>Que vous êtes joli ! que vous me semblez beau !</span><span>Sans mentir, si votre ramage</span><span>Se rapporte à votre plumage,</span><span>Vous êtes le Phénix des hôtes de ces bois. »</span><span>À ces mots le Corbeau ne se sent pas de joie ;</span><span>Et pour montrer sa belle voix,</span><span>Il ouvre un large bec, laisse tomber sa proie.</span><span>Le Renard s’en saisit, et dit : « Mon bon Monsieur,</span><span>Apprenez que tout flatteur</span><span>Vit aux dépens de celui qui l’écoute.</span><span>Cette leçon vaut bien un fromage, sans doute. »</span><span>Le Corbeau, honteux et confus,</span><span>Jura, mais un peu tard, qu’on ne l’y prendrait plus.</span></p></div>
+</div></section>
+<section class="sec panel owl-t"><div class="wrap">
+<h2>Lire, et garder ce qui compte</h2>
+<div class="ecrans">
+<figure><div class="tel"><img src="../img/owlpage-surligner.webp" width="640" height="1391" alt="Un passage sélectionné dans une fable, avec les couleurs et les actions proposées" loading=lazy></div><figcaption><strong>Surlignez</strong><span>Sélectionnez un passage, choisissez une couleur, ajoutez une note. Un mot vous échappe ? Sa définition est à portée de doigt.</span></figcaption></figure>
+<figure><div class="tel"><img src="../img/owlpage-ecouter.webp" width="640" height="1391" alt="La lecture à voix haute : la phrase lue est mise en couleur" loading=lazy></div><figcaption><strong>Écoutez</strong><span>Une voix lit le livre et la phrase en cours s’éclaire. Une minuterie peut l’arrêter le soir.</span></figcaption></figure>
+<figure><div class="tel"><img src="../img/owlpage-notes.webp" width="640" height="1391" alt="L'onglet Notes et ses citations de plusieurs couleurs" loading=lazy></div><figcaption><strong>Retrouvez</strong><span>Citations, notes, signets et mots cherchés dans tous vos livres sont réunis dans un seul onglet.</span></figcaption></figure>
+</div></div></section>
+<section class="sec owl-t"><div class="wrap duo">
+<h2>Quatorze formats, une seule bibliothèque</h2>
+<dl class="rangs">
+<div><dt>Livres</dt><dd>EPUB, MOBI, AZW3 et FB2.</dd></div>
+<div><dt>Documents</dt><dd>PDF, DOC, DOCX, ODT, RTF, TXT, HTML et Markdown.</dd></div>
+<div><dt>Bandes dessinées</dt><dd>CBZ et CBR.</dd></div>
+<div><dt>Non pris en charge</dt><dd>Les livres protégés par un verrou numérique (DRM).</dd></div>
+</dl></div></section>
+<section class="sec owl-t"><div class="wrap">
+<h2>Des livres bien rangés, et bien à vous</h2>
+<div class="liste">
+<div><h3>Un dossier entier d’un coup</h3><p>Choisissez un dossier : Owlpage y trouve tous les livres, sous-dossiers compris.</p></div>
+<div><h3>Chaque livre à sa place</h3><p>Par auteur, série, format ou langue, dans vos collections, parmi les favoris ou les livres à lire.</p></div>
+<div><h3>Chercher dans le livre</h3><p>Un mot, un chapitre, une page en miniature : vous y êtes, et un bouton vous ramène où vous en étiez.</p></div>
+<div><h3>Vos livres restent chez vous</h3><p>Vos fichiers et vos notes sont gardés sur votre téléphone, sans compte à créer. Vous changez d’appareil ? Une sauvegarde garde vos notes, vos collections et votre progression. <a href="confidentialite/">Lire la politique de confidentialité</a></p></div>
+<div><h3>Gratuite</h3><p>L’application s’utilise gratuitement. La publicité n’apparaît jamais pendant la lecture, et un achat unique la retire pour toujours.</p></div>
+<div><h3>Un problème, une question ?</h3><p>Dans les réglages, « Signaler un problème » prépare un rapport que vous relisez avant l’envoi. Vous pouvez aussi écrire à <a href="mailto:owlpage@verpys.fr">owlpage@verpys.fr</a>.</p></div>
+</div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div><a class="logo" href="../"><svg viewBox="4 4 58 58" aria-hidden="true"><circle cx="18.5" cy="18.5" r="9.5" fill="none" stroke="var(--logo)" stroke-width="7"/><rect x="35" y="5.5" width="25" height="25" rx="6" fill="#ffc83d"/><path d="M9 36.5v20a3 3 0 0 0 4.6 2.5l15.6-10a3 3 0 0 0 0-5L13.6 34a3 3 0 0 0-4.6 2.5z" fill="#2459e8"/><rect x="37.5" y="37" width="20" height="20" rx="5" fill="none" stroke="var(--logo-vide)" stroke-width="3" stroke-dasharray="5 4.2"/></svg>Verpys Lab</a><p class="soft">Applications mobiles pour Android et iPhone.</p></div>
+<ul><li><a href="../metro-quest/">Métro Quest Paris</a></li><li><a href="../pixy/">Pixy</a></li><li><a href="../castnwatch/">Cast’n Watch</a></li><li><a href="../owlpage/">Owlpage</a></li></ul>
+<ul><li><a href="mailto:owlpage@verpys.fr">owlpage@verpys.fr</a></li><li><a href="../mentions-legales/">Mentions légales</a></li><li><a href="../owlpage/confidentialite/">Confidentialité d’Owlpage</a></li></ul>
+<p class="legal">Google Play est une marque de Google LLC. App Store et iPhone sont des marques d’Apple Inc. Texte d’exemple : Jean de La Fontaine, Fables, 1668.</p>
+</div></footer>
+<script>
+{
+  // Les thèmes et les tailles sont ceux de l'application.
+  const page = document.getElementById("page"), feuille = document.getElementById("feuille"), affiche = document.getElementById("taille");
+  const boutons = page.querySelectorAll("[data-pas]");
+  let taille = 112;
+  const regler = () => {
+    const { fond, encre, accent } = page.querySelector("[name=theme]:checked").dataset;
+    page.style.setProperty("--fond", fond); page.style.setProperty("--encre", encre); page.style.setProperty("--accent", accent);
+    feuille.style.fontFamily = page.querySelector("[name=police]:checked").value + ", serif";
+    feuille.style.fontSize = taille + "%";
+    affiche.textContent = taille + "\u00a0%";
+    boutons.forEach((b) => { b.disabled = +b.dataset.pas < 0 ? taille <= 88 : taille >= 160; });
+  };
+  if (matchMedia("(prefers-color-scheme: dark)").matches) page.querySelector("[value=Nuit]").checked = true;
+  page.addEventListener("change", regler);
+  boutons.forEach((b) => b.addEventListener("click", () => { taille += +b.dataset.pas; regler(); }));
+  regler();
+}
+</script>
+</body>
+</html>

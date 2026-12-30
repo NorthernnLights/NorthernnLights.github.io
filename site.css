@@ -1,8 +1,16 @@
-/* Site de Verpys Lab. Une feuille pour toutes les pages ; chaque application a sa couleur (.pixy, .mq, .cnw). */
+/* Site de Verpys Lab. Une feuille pour toutes les pages ; chaque application a sa couleur (.pixy, .mq, .cnw, .owl). */
 @font-face { font-family: "Schibsted Grotesk"; font-weight: 400 900; font-display: swap; src: url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2"); }
 @font-face { font-family: "Schibsted Grotesk"; font-weight: 400 900; font-display: swap; src: url(fonts/schibsted-grotesk-latin-ext-wght-normal.woff2) format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F; }
 @font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; font-display: swap; src: url(fonts/bricolage-grotesque-latin.woff2) format("woff2"); }
 @font-face { font-family: "Poppins"; font-weight: 600; font-display: swap; src: url(fonts/poppins_semibold.woff2) format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 200 900; font-display: swap; src: url(fonts/source-serif-4-latin-wght-normal.woff2) format("woff2"); }
+@font-face { font-family: Literata; font-weight: 200 900; font-display: swap; src: url(fonts/literata-latin-wght-normal.woff2) format("woff2"); }
+@font-face { font-family: Garamond; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Garamond; font-weight: 700; font-display: swap; src: url(fonts/eb-garamond-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: Atkinson; font-weight: 400; font-display: swap; src: url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Atkinson; font-weight: 700; font-display: swap; src: url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: OpenDyslexic; font-weight: 400; font-display: swap; src: url(fonts/opendyslexic-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: OpenDyslexic; font-weight: 700; font-display: swap; src: url(fonts/opendyslexic-latin-700-normal.woff2) format("woff2"); }
 
 :root { color-scheme: light dark; --bg: #fff; --ink: #14152a; --soft: #55576d; --line: #dcdde6; --panel: #f3f3f6; --link: #1b3a6b; --logo: #1b3a6b; --logo-vide: #a9aec2;
   --jaune: #ffc83d; --marine: #1b3a6b; --bleu: #2459e8; }
@@ -48,8 +56,8 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Accueil */
 .intro { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px 56px; align-items: end; padding-block: clamp(28px, 5vw, 64px) clamp(28px, 4vw, 48px); }
-.trio { display: grid; grid-template-columns: repeat(3, 1fr); }
-.trio a { --focus: #fff; display: flex; flex-direction: column; height: clamp(500px, 50vw, 660px); overflow: hidden; padding: clamp(22px, 2.6vw, 40px) clamp(18px, 2.6vw, 40px) 0; text-decoration: none; color: #fff; }
+.trio { display: grid; grid-template-columns: repeat(4, 1fr); }
+.trio a { --focus: #fff; display: flex; flex-direction: column; height: clamp(500px, 44vw, 660px); overflow: hidden; padding: clamp(22px, 2.2vw, 40px) clamp(18px, 2.2vw, 40px) 0; text-decoration: none; color: #fff; }
 .trio a:focus-visible { outline-offset: -6px; }
 .trio h2 { font-size: clamp(1.625rem, 2.7vw, 2.375rem); }
 .trio p { margin-top: 8px; font-size: 1.0625rem; line-height: 1.4; max-width: 30ch; }
@@ -61,6 +69,7 @@ a:hover { text-decoration-thickness: 2px; }
 .trio a.pixy { --focus: #14152a; color: #14152a; }
 .mq { --focus: #fff; background: var(--marine); color: #fff; }
 .cnw { --focus: #fff; background: linear-gradient(165deg, #1f49cf, #2459e8 55%, #1c9fd8); color: #fff; }
+.owl { --focus: #fff; background: linear-gradient(165deg, #744430, #4d271b); color: #fff; }
 .mot { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; letter-spacing: -.04em; }
 .mot span { position: relative; display: inline-block; letter-spacing: 0; margin-right: -.04em; }
 .mot i { position: absolute; left: 50%; bottom: .8em; width: .2em; height: .2em; margin-left: -.1em; border-radius: .04em; background: var(--point, #3b5bdb); }
@@ -99,6 +108,7 @@ a:hover { text-decoration-thickness: 2px; }
 .paire .tel:last-child { right: 0; top: 36px; }
 .pixy h1, .pixy-t h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; }
 .cnw h1, .cnw-t h2 { font-family: Poppins, sans-serif; font-weight: 600; letter-spacing: -.015em; }
+.owl h1, .owl-t h2 { font-family: "Source Serif 4", serif; }
 .liste { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 32px 40px; margin-top: 36px; }
 .liste p { margin-top: 6px; color: var(--soft); }
 .ecrans { display: flex; gap: clamp(20px, 3vw, 40px); margin-top: 36px; }
@@ -166,6 +176,31 @@ a:hover { text-decoration-thickness: 2px; }
 .salon .tel img { border-radius: 19px; }
 .salon small { display: block; text-align: right; font-size: .8125rem; margin: 14px 0 90px; padding-left: 36%; }
 
+/* Owlpage : la page à régler */
+.page { --fond: #fff; --encre: #1c1c1e; --accent: #157a72; --focus: var(--encre); --filet: color-mix(in srgb, var(--encre) 28%, transparent); background: var(--fond); color: var(--encre); transition: background-color .3s, color .3s; }
+@media (prefers-color-scheme: dark) { .page { --fond: #000; --encre: #c9c9ce; --accent: #3dbdb0; } }
+.reglage { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px clamp(32px, 6vw, 96px); align-items: start; }
+.page fieldset { border: 0; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.page legend { padding: 0; margin-bottom: 10px; font-weight: 700; }
+.page label { position: relative; cursor: pointer; }
+.page input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.page label:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 14px; }
+.themes label { width: 66px; text-align: center; font-size: .875rem; }
+.themes i { display: grid; place-items: center; height: 58px; margin-bottom: 6px; border-radius: 13px; box-shadow: 0 0 0 1px var(--filet); font: 700 1.5rem "Source Serif 4", serif; }
+.themes :checked + i { box-shadow: 0 0 0 2px var(--fond), 0 0 0 5px var(--accent); }
+.themes label:has(:checked) { font-weight: 700; }
+.polices label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--filet); }
+.polices label:has(:checked) { box-shadow: inset 0 0 0 3px var(--accent); }
+.taille { display: inline-flex; align-items: center; margin-top: 28px; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--filet); }
+.taille button { appearance: none; border: 0; background: none; color: inherit; width: 60px; height: 48px; font: 700 1rem "Source Serif 4", serif; cursor: pointer; }
+.taille button:last-child { font-size: 1.625rem; }
+.taille button:disabled { opacity: .35; cursor: default; }
+.taille output { min-width: 4.5em; text-align: center; font-variant-numeric: tabular-nums; }
+.feuille { height: 39rem; overflow: hidden; font-family: Literata, serif; font-size: 112%; line-height: 1.5; -webkit-mask-image: linear-gradient(#000 calc(100% - 4rem), transparent); mask-image: linear-gradient(#000 calc(100% - 4rem), transparent); }
+.feuille h3 { font-size: 1.5em; margin-bottom: 1em; }
+.feuille p { max-width: none; }
+.feuille span { display: block; padding-left: 1.5em; text-indent: -1.5em; }
+
 /* Textes longs */
 .texte { max-width: 46rem; margin-inline: auto; padding-block: clamp(32px, 5vw, 64px); }
 .texte h1 { font-size: clamp(2rem, 4.5vw, 2.75rem); margin-bottom: 14px; }
@@ -173,15 +208,18 @@ a:hover { text-decoration-thickness: 2px; }
 .texte p, .texte ul { margin: 12px 0; max-width: none; }
 .texte ul { padding-left: 1.25em; }
 .texte li { margin: 5px 0; }
+.texte a { overflow-wrap: anywhere; }
 .table { overflow-x: auto; margin: 18px 0; }
 .table table { border-collapse: collapse; width: 100%; font-size: .9375rem; }
 .table th, .table td { text-align: left; vertical-align: top; padding: 11px 16px 11px 0; border-bottom: 1px solid var(--line); }
 .table th { color: var(--soft); font-weight: 500; }
 
+@media (max-width: 1100px) { .trio { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 900px) {
-  .hero .wrap, .plan, .duo { grid-template-columns: 1fr; }
+  .hero .wrap, .plan, .duo, .reglage { grid-template-columns: 1fr; }
   .hero .txt { padding-bottom: 0; }
   .fiche { min-height: 0; }
+  .feuille { height: 30rem; }
   .paire { max-width: 520px; width: 100%; margin-inline: auto; }
   .salon { max-width: 620px; }
 }
@@ -215,4 +253,5 @@ a:hover { text-decoration-thickness: 2px; }
   .table td { display: block; padding: 2px 0; border: 0; }
   .table td::before { content: attr(data-label); display: block; color: var(--soft); font-size: .875rem; margin-top: 6px; }
 }
+@media (max-width: 380px) { .top nav { column-gap: 14px; } .top nav a { font-size: .9375rem; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
